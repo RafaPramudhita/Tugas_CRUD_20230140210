@@ -1,5 +1,4 @@
 ## 🌐 Tampilan Web Interface
-<img width="2879" height="1621" alt="image" src="https://github.com/user-attachments/assets/cfea1834-df01-40c1-86df-a09f58fb47a4" />
 
 
 ### 1️⃣ Create
