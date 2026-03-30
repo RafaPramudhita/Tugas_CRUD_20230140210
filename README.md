@@ -10,10 +10,10 @@
 **Request Body:**
 ```json
 {
-  "nomorKtp": "233",
-  "namaLengkap": "Muhammad Shidqul",
-  "alamat": "Dompu",
-  "tanggalLahir": "2002-03-03",
+  "nomorKtp": "20230140210",
+  "namaLengkap": "Muhammad Rafa Pramudhita",
+  "alamat": "Jalan ngawi, Desa joemokerto",
+  "tanggalLahir": "2005-08-13",
   "jenisKelamin": "Laki-Laki"
 }
 
@@ -21,12 +21,12 @@
 Response Body (success):
 ```json
 {
-    "alamat": "Dompu",
-    "id": 2,
+    "alamat": "Jalan ngawi, Desa joemokerto",
+    "id": 1,
     "jenisKelamin": "Laki-Laki",
-    "namaLengkap": "Muhammad Shidqul",
-    "nomorKtp": "233",
-    "tanggalLahir": "2002-03-03T00:00:00.000Z"
+    "namaLengkap": "Muhammad Rafa Pramudhita",
+    "nomorKtp": "20230140210",
+    "tanggalLahir": "2005-08-13T00:00:00.000Z"
 }
 
 ```
@@ -38,22 +38,22 @@ Response Body (success):
 **Request Body:**
 ```json
 {
-  "nomorKtp": "233",
-  "namaLengkap": "Muhammad Shidqul",
-  "alamat": "NTB (UPDATE)",
-  "tanggalLahir": "2002-03-03",
+  "nomorKtp": "20230140210",
+  "namaLengkap": "Muhammad Rafa Pramudhita",
+  "alamat": "Serang (UPDATE)",
+  "tanggalLahir": "2005-08-13",
   "jenisKelamin": "Laki-Laki"
 }
 ```
 Response Body (success):
 ```json
 {
-    "alamat": "NTB (UPDATE)",
-    "id": 2,
+    "alamat": "Serang (UPDATE)",
+    "id": 1,
     "jenisKelamin": "Laki-Laki",
-    "namaLengkap": "Muhammad Shidqul",
-    "nomorKtp": "233",
-    "tanggalLahir": "2002-03-03T00:00:00.000Z"
+    "namaLengkap": "Muhammad Rafa Pramudhita",
+    "nomorKtp": "20230140210",
+    "tanggalLahir": "2005-08-13T00:00:00.000Z"
 }
 ```
 
@@ -67,20 +67,20 @@ Response Body (success):
 ```json
 [
     {
-        "alamat": "NTB",
+        "alamat": "Serang",
         "id": 1,
         "jenisKelamin": "Laki-Laki",
-        "namaLengkap": "Muhammad Shidqul Iman",
+        "namaLengkap": "Muhammad Rafa Pramudhita",
         "nomorKtp": "20230140233",
-        "tanggalLahir": "2026-03-03T16:00:00.000Z"
+        "tanggalLahir": "2005-08-13"
     },
     {
         "alamat": "NTB (UPDATE)",
-        "id": 2,
+        "id": 1,
         "jenisKelamin": "Laki-Laki",
-        "namaLengkap": "Muhammad Shidqul",
-        "nomorKtp": "233",
-        "tanggalLahir": "2002-03-02T16:00:00.000Z"
+        "namaLengkap": "Muhammad Rafa Pramudhita",
+        "nomorKtp": "20230140233",
+        "tanggalLahir": "2005-08-13T00:00:00.000Z"
     }
 ]
 ```
@@ -95,4 +95,5 @@ Response Body (success):
 Data berhasil dihapus
 ```
 DATABASE
-<img width="2877" height="1703" alt="image" src="https://github.com/user-attachments/assets/3c58db70-a053-497b-8ffa-dfa9f62271ee" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/41065ccd-f2ba-4b22-9605-20bb6591133c" />
+
