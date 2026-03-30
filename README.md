@@ -1,4 +1,5 @@
 ## 🌐 Tampilan Web Interface
+<img width="1920" height="1080" alt="Screenshot 2026-03-14 232019" src="https://github.com/user-attachments/assets/ac03930e-2db1-47ae-96bf-d1e0da1fa7dd" />
 
 
 ### 1️⃣ Create
